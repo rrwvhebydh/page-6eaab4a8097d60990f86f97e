@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "8be4bfff81c830986598cf40",
+  "owner": "rrwvhebydh",
+  "repo": "page-6eaab4a8097d60990f86f97e",
+  "title": "weyolo",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6eaab4a8097d60990f86f97e",
+      "a": "weyolo",
+      "b": "2027最新官网",
+      "entity": "weyolo",
+      "brand": "weyolo",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "20dee825248c8c934def92541fbebf64484745c011dc288bba4952c1918b98c0",
+      "content": {
+        "primary_entity": "weyolo",
+        "keyword1": "weyolo",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_DESCRIPTION": "，weyolo 面向跨境电商、海外直播与远程办公场景，提供覆盖多地区的网络加速订阅。基础版 ¥15/月适合个人轻量使用，旗舰版 ¥35/月以 300GB 流量和 IPLC 专线满足游戏与高清流媒体，团队版 ¥85/月则提供 1000GB 流量与 20 台设备同时在线，方便小型团队协作。按年付可节省两个月费用，客户端支持订阅导入，选择套餐时优先考虑设备数量和月度流量需求。",
+          "AI_HERO_SUBTITLE": "跨境网络加速按月订阅",
+          "AI_HERO_INTRO": "weyolo 提供基础版、旗舰版和团队版三档海外加速订阅，覆盖流媒体、游戏专线与团队协作场景。用户可根据设备数量和流量需求选择月付或年付方案，并通过客户端导入订阅使用。",
+          "AI_VISUAL_TITLE": "选择适合你的加速方案",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "年付相当于十个月费用",
+          "AI_HIGHLIGHT_3": "IPLC 专线优化游戏延迟",
+          "AI_FEATURES_TITLE": "套餐与订阅要点",
+          "AI_FEATURES_INTRO": "从设备数量、月流量和专线需求出发，快速定位匹配方案。",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台，旗舰版 5 台，团队版可 20 台同时在线。",
+          "AI_FEATURE_TITLE_2": "按流量选档",
+          "AI_FEATURE_TEXT_2": "100GB、300GB 与 1000GB 三档月流量，按使用强度逐级提升。",
+          "AI_FEATURE_TITLE_3": "订阅周期成本",
+          "AI_FEATURE_TEXT_3": "年付价格约为十个月月付费用，长期使用更划算。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，再导入订阅链接即可使用。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合单人轻量浏览，旗舰版适合游戏与流媒体，团队版适合多设备协作。",
+          "AI_GUIDE_TITLE": "使用三步",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅配置，按顺序操作即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务方案",
+          "AI_STEP_TEXT_1": "根据设备数量与流量需求，在基础版、旗舰版或团队版中选定一档。",
+          "AI_STEP_TITLE_2": "确认适配要求",
+          "AI_STEP_TEXT_2": "核对当前设备系统与同时在线数量，确保不超过所选套餐限制。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅地址，完成节点连接与加速设置。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对套餐更省心",
+          "AI_CLOSING_TEXT": "按设备与流量需求选定档位，即可开始配置订阅使用。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，适合手机加电脑两台日常使用；偶尔看高清视频或需要多设备同时在线的用户，旗舰版的 300GB 与 5 台设备会更从容。",
+          "AI_FAQ_ANSWER_2": "旗舰版与团队版都包含原生流媒体解锁，团队版的 VIP 节点带宽更高，适合多设备同时播放或多人在线场景。",
+          "AI_FAQ_ANSWER_3": "可以。同一账号在套餐允许的设备数内可同时登录多台设备，超出数量时需要在客户端中退出不用的设备。",
+          "AI_FAQ_ANSWER_4": "按年付通常更划算，基础版年付 150 元、旗舰版 350 元、团队版 850 元，比按月购买节省约两个月的费用。",
+          "AI_FAQ_ANSWER_5": "在客户端中使用订阅地址一键导入配置，线路更新后重新拉取订阅即可同步到最新节点列表，无需手动逐个添加。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版该怎么选？",
+          "AI_FAQ_QUESTION_2": "流媒体解锁在哪些套餐中提供？",
+          "AI_FAQ_QUESTION_3": "同一个账号能同时在多台设备上使用吗？",
+          "AI_FAQ_QUESTION_4": "按年付和按月付哪个更划算？",
+          "AI_FAQ_QUESTION_5": "订阅配置如何导入客户端？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--yournetspeeder-t45yp68p.com",
+    "host": "xn--yournetspeeder-t45yp68p.com"
+  },
+  "file_hashes": {
+    "index.html": "f658b4d7429ae74afae54478e7db58b1b605c811bcdcfbae84ed0e591e846773",
+    "sitemap.xml": "a9a50579202ad7b4c2664849953e0bbc0a9767d1c9529af293b954f4f2b8dfec",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c386c1fb542f50a51224042ee51118bc9fa5277a2ede07b7322666cd0e0dbe94",
+    "robots.txt": "63009dd1528e0d3587661bc1d0ea7e3f1ffbb07d990a2f2ee593f4403557c8ab",
+    "047d226efef8b9c4e14752f156bb4e9c.txt": "150f9b7dbb7c20edd74ad68baf805f2d9277772e94e1949c81d36e130df5eb33"
+  },
+  "revision": "574114f40613b01ffceda954b6f980cd720f39ddd30e939383229343634d322c"
+}
